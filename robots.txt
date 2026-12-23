@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rmwebsites.github.io/veganeats_test/sitemap.xml
