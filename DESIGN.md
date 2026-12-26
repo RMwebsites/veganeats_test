@@ -1,13 +1,3 @@
-# Veganeats Caffe: design
-**Concept: write on the cake.** Their most distinctive product is cakes to order with piped lettering. The visitor types a message, picks a shape and the order goes out as an email from their own program.
-- Colours: the clover leaves of the logo, honey cakes, berry icing. Type: Lilita One + Nunito Sans; Pacifico only for the piping. PT with an EN switch.
-- No opening hours: Google shows it closed every day this week. Signature motion: the message is piped, once.
-
-## Contrast (WCAG AA)
-| Pair | Ratio |
-|---|---|
-| branco no trevo (#FFFFFF on #1B7336) | 5.91 |
-| escuro no mel (#0F2A17 on #F4AE2B) | 8.02 |
-| branco na baga (#FFFFFF on #A8322A) | 6.66 |
-| texto (#35503D on #FFFFFF) | 8.87 |
-
+# Veganeats Caffe: design (cook run 3, 26 Dec 2026)
+Clover green and white from the logo, pink and white from their piped heart cakes. Berkshire Swash (retro swash letters), lime yellow on red and green and a gold oval frame, from their posters; Figtree for text. Signature: buttercream shells pipe themselves round a heart cake with the scroll and the visitor writes the message. Quote is their Facebook intro, word for word. Hours from their Instagram bio, 25 Dec 2026.
+Source: cook_email/run3/src/v_vegan.py, build with build.py. Do not edit index.html by hand. Photos are free Unsplash placeholders. Reduced motion shows everything, still.
